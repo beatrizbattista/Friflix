@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    margin-top: -18px;
+    padding: 0;
+    background-color: rgb(15, 15, 15);
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+
+
+/* GERAL */
+
+header {
+    background-color: black;
+    padding: 10px 0;
+}
+
+.headerzao {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: center;     /* alinha verticalmente */
+    gap: 40px;               /* espaço entre logo e links */
+    margin-top: 0px;
+}
+
+#logo img {
+    height: 70px;
+    width: 70px;
+}
+
+#páginas a {
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.conteudo-filme {
+    display: flex;
+    align-items: flex-start; /* Alinha o topo da imagem com o topo do texto */
+    gap: 30px;               /* Espaço entre imagem e texto */
+    padding: 20px;
+    width: 1400px;
+    margin-top: 10px;
+}
+
+#titulo {
+    font-size: 30px;
+    font-weight: bolder;
+    margin: 0;
+    margin-left: 18px;
+    color: red;
+}
+
+#ano{
+    font-size: smaller;
+    color: white;
+    margin-left: 20px;
+    margin-top: -3px;
+}
+
+#sinopse {
+    font-size: 16px;
+    margin-top: 10px;
+    margin-left: 25px;
+    text-align: justify;
+    color: white;
+}
+
+.conclave_poster{
+    margin-left: 25px;
+    border-radius: 2.5%;
+    transition: transform 0.3s ease;
+}
+
+.conclave_poster:hover{
+    transform: scale(1.1);
+}
+
+.genero{
+    color: white;
+    align-items: flex-start; /* Alinha o topo da imagem com o topo do texto */
+    gap: 30px;              /* Espaço entre imagem e texto */
+    margin-left: 25px;
+}
+
+#genero_titulo{
+    font-size: large;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+#genero_conteudo{
+    margin-top: -15px;
+}
+
+.creditos{
+    color: white;
+    align-items: flex-start;
+    gap: 30px;
+    margin-left: 25px;
+}
+
+#titulo_direcao{
+    font-size: large;
+    font-weight: bold;
+    margin-top: 14px;
+}
+
+#diretor{
+    margin-top: -15px;
+}
+
+#titulo_roteiristas{
+    font-size: large;
+    font-weight: bold;
+}
+
+#roteiristas{
+    margin-top: -15px;
+}
+
+#titulo_artistas{
+    font-size: large;
+    font-weight: bold;
+}
+
+#artistas{
+    margin-top: -15px;
+}
+
+#saiba_mais{
+    color: red;
+    text-decoration: none;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+}
